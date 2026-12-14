@@ -1,7 +1,7 @@
 Timffle socket helper - licences
 ================================
 
-These downloads (timffle-helper-windows-*.exe, timffle-helper-macos-*.zip,
+These downloads (timffle-helper-windows-*.exe, timffle-helper-macos-*.pkg,
 timffle-helper-linux-*.tar.gz) are the Timffle socket helper, the small per-user
 program that lets the Timffle Chrome extension open the TCP connections that Flash
 games need. Timffle is an unofficial fork of Ruffle (https://ruffle.rs/) and is not
